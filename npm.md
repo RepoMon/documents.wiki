@@ -1,0 +1,1 @@
+* use https://docs.npmjs.com/cli/shrinkwrap
