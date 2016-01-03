@@ -8,7 +8,7 @@
 * **repo-mon.repository.deactivated**
   * remove a task from the schedule service
 * **repo-mon.update.scheduled** - _is this an event? more of a command_
-  * run an update task****
+  * run an update task
 
 # Exchanges
 * **repo-mon.main** - currently all events are published to this fanout exchange
