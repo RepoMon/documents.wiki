@@ -3,10 +3,14 @@
   * store an owner and token in the token service
 * **repo-mon.repository.added**
   * insert a repository into the repository service
+* **repo-mon.repository.removed**
+  * remove a repository from the repository service
 * **repo-mon.repository.activated**
   * insert a task into the schedule service
+  * flag a repository as active in the repository service
 * **repo-mon.repository.deactivated**
   * remove a task from the schedule service
+  * flag a repository as inactive in the repository service
 * **repo-mon.update.scheduled** - _is this an event? more of a command_
   * run an update task
 
