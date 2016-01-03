@@ -4,6 +4,7 @@
 * **repo-mon.repository.added**
   * insert a repository into the repository service
 * **repo-mon.repository.removed**
+  * remove a task from the schedule service
   * remove a repository from the repository service
 * **repo-mon.repository.activated**
   * insert a task into the schedule service
