@@ -10,3 +10,5 @@ For composer this API provides a json report
 `curl -H "Accept: application/json" https://security.sensiolabs.org/check_lock -F lock=@/path/to/composer.lock`
 
 It would be cool to be able to provide a way (API) to bump the patch version to the highest necessary to remove the problems, with the understanding that patch versions are 'safe' to upgrade.
+
+This packagist API provides available versions `https://packagist.org/packages/[vendor]/[package].json`
