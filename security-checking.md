@@ -11,4 +11,18 @@ For composer this API provides a json report
 
 It would be cool to be able to provide a way (API) to bump the patch version to the highest necessary to remove the problems, with the understanding that patch versions are 'safe' to upgrade.
 
-This packagist API provides available versions `https://packagist.org/packages/[vendor]/[package].json`
+This packagist API provides available versions `https://packagist.org/packages/[vendor]/[package].json` - it could be read and used to bump patch versions of libs to the highest. 
+
+This could cause problems though and maybe a better API would provide the highest safe patch version for any packagist library.
+
+An API would develop over time records of libs and issues and by using the security API which patches fix which problems.
+
+eg. supply the library and the current version and it responds with the safest version.
+
+GET http://safe-version-service/vendor/library/version
+respond with either the same version if it is safe or next highest safe if not 
+
+build up the database on demand
+
+Then deal with updating a composer file and all its dependencies.
+
