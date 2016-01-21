@@ -1,14 +1,18 @@
 Use https://github.com/KnpLabs/php-github-api 
 
 * To authenticate
+ * $client->authenticate($token, Github\Client::AUTH_HTTP_TOKEN);
 * To get a user's repositories
+ * $client->api('user')->repositories($user);
 * To get files and update them
  * Create a branch https://developer.github.com/v3/git/refs/#create-a-reference
  * (also https://gist.github.com/potherca/3964930)
  * and Github\Api\GitData\References::create()
- * Get a file 
- * $fileContent = $client->api('repo')->contents()->download('timothy-r', 'rndr-twig', '/src/composer.json', 'master');
- * Change the file (eg. composer.lock) locally
+ * Get (find) file(s) in the branch
+ * https://developer.github.com/v3/repos/contents/#get-contents
+ * Github\Api\Repository\Contents::download()
+ * $fileContent = $client->api('repo')->contents()->download($user, $repo, $file, $branch);
+ * Change the file (eg. composer.lock) locally using a dependency manager
  * Update the file in the remote repo
- * Github\Api\Repository::update()
+ * Github\Api\Repository\Contents::update()
  * https://developer.github.com/v3/repos/contents/#update-a-file
