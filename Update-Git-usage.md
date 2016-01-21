@@ -8,7 +8,7 @@ Use https://github.com/KnpLabs/php-github-api
  * Create a branch https://developer.github.com/v3/git/refs/#create-a-reference
  * (also https://gist.github.com/potherca/3964930)
  * and Github\Api\GitData\References::create()
- * Get (find) file(s) in the branch
+ * Get (find) file(s) in the branch using search API **repo:user/repository extension:.json**
  * https://developer.github.com/v3/repos/contents/#get-contents
  * Github\Api\Repository\Contents::download()
  * $fileContent = $client->api('repo')->contents()->download($user, $repo, $file, $branch);
