@@ -1,6 +1,7 @@
 ## js
 * http://retirejs.github.io/retire.js/ for js
 * https://nodesecurity.io/tools
+* https://docs.npmjs.com/cli/outdated 
 
 ## php
 * https://security.sensiolabs.org/ for php
