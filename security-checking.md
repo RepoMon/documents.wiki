@@ -8,6 +8,7 @@
 ## general
 * https://www.owasp.org/index.php/Top_10_2013-A9-Using_Components_with_Known_Vulnerabilities
 
+## plan
 * first step, scan dependencies for vulnerabilities and provide a report
 * second, bump dependency versions to secure ones and submit a pull request
 
