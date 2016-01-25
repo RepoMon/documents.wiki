@@ -19,8 +19,9 @@ An API would develop over time records of libs and issues and by using the secur
 
 eg. supply the library and the current version and it responds with the safest version.
 
-GET http://safe-version-service/vendor/library/version
-respond with either the same version if it is safe or next highest safe if not 
+GET http://safe-version-service/vendor/library/version (this is a composer format, for npm packages specify the vendor as npm? or add a language parameter before vendor?
+
+Respond with either the same version if it is safe or next highest safe if not?
 
 build up the database on demand
 
