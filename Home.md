@@ -10,3 +10,5 @@
  * for tokens, owner & token
 * schedule persistence
 * task persistence (owned by repo-man service)
+
+* see http://semver.mwl.be/#?package=madewithlove%2Felasticsearcher&version=%5E0.4.1&minimum-stability=stable
